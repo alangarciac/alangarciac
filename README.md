@@ -21,9 +21,5 @@ Technical Lead focused on **scalable distributed systems** and **AI**. I design 
 - **AI:** applied AI and agent-based systems
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,aws&theme=dark" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=java,spring,aws,python&theme=dark" alt="Java, Spring, AWS, Python" height="48"><img src="icons/claude.svg" alt="Claude" height="48"><img src="icons/openai.svg" alt="OpenAI" height="48">
 </p>
-
-## 🤝 Let's talk
-
-Open to technical leadership roles and freelance engagements around distributed systems and AI. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/alangarciac/).
