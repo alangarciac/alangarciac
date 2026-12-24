@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="370" viewBox="0 0 1600 370" role="img" aria-labelledby="title desc">
+  <title id="title">Alan Garcia Camiña — Technical Lead</title>
+  <desc id="desc">A transparent GitHub-inspired terminal profile banner.</desc>
+  <style>
+    text { font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace; }
+    .name { fill: #e6edf3; font-size: 64px; font-weight: 700; letter-spacing: -2px; }
+    .muted { fill: #9198a1; }
+    .accent { fill: #3fb950; }
+    .chrome { fill: none; stroke: #30363d; stroke-width: 2; }
+    @media (prefers-color-scheme: light) {
+      .name { fill: #1f2328; }
+      .muted { fill: #59636e; }
+      .accent { fill: #1a7f37; }
+      .chrome { stroke: #d1d9e0; }
+    }
+  </style>
+  <rect class="chrome" x="13" y="14" width="1574" height="342" rx="15"/>
+  <path class="chrome" d="M13 69 H1587"/>
+  <circle cx="39" cy="42" r="6" fill="#f85149"/>
+  <circle cx="59" cy="42" r="6" fill="#d29922"/>
+  <circle cx="79" cy="42" r="6" fill="#3fb950"/>
+  <text class="muted" x="102" y="49" font-size="19">profile.sh</text>
+  <text class="accent" x="72" y="135" font-size="25" font-weight="600">$ whoami</text>
+  <text class="name" x="72" y="219">Alan Garcia Camiña</text>
+  <text class="muted" x="75" y="271" font-size="30">Technical Lead | Distributed Systems &amp; AI</text>
+  <rect class="accent" x="839" y="247" width="13" height="30" rx="1.5"/>
+</svg>
